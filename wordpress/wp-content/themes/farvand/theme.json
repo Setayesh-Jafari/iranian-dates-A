@@ -1,0 +1,53 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "760px",
+      "wideSize": "1200px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        { "slug": "forest", "name": "Forest Green", "color": "#0F3D2E" },
+        { "slug": "olive", "name": "Olive Green", "color": "#6B8E3A" },
+        { "slug": "earth", "name": "Earth Brown", "color": "#A67C3F" },
+        { "slug": "cream", "name": "Warm Cream", "color": "#F9F6EE" },
+        { "slug": "white", "name": "White", "color": "#FFFFFF" },
+        { "slug": "ink", "name": "Ink", "color": "#20362E" }
+      ],
+      "gradients": []
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        { "slug": "small", "name": "Small", "size": "clamp(0.75rem, 1vw, 1rem)" },
+        { "slug": "medium", "name": "Medium", "size": "clamp(1.25rem, 2vw, 2rem)" },
+        { "slug": "large", "name": "Large", "size": "clamp(2.5rem, 6vw, 5rem)" }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fontSizes": [
+        { "slug": "small", "name": "Small", "size": "0.875rem" },
+        { "slug": "medium", "name": "Medium", "size": "1rem" },
+        { "slug": "large", "name": "Large", "size": "clamp(1.5rem, 3vw, 2.25rem)" },
+        { "slug": "x-large", "name": "Extra large", "size": "clamp(2.5rem, 6vw, 4.75rem)" }
+      ]
+    },
+    "blocks": {
+      "core/button": { "border": { "radius": true } },
+      "core/image": { "lightbox": { "allowEditing": true } }
+    }
+  },
+  "styles": {
+    "color": { "background": "#F9F6EE", "text": "#20362E" },
+    "typography": { "fontFamily": "Inter, Estedad, sans-serif", "lineHeight": "1.7" },
+    "elements": {
+      "link": { "color": { "text": "#0F3D2E" }, "typography": { "textDecoration": "underline" } },
+      "heading": { "color": { "text": "#0F3D2E" }, "typography": { "fontFamily": "Fraunces, Gandom, Georgia, serif", "lineHeight": "1.12" } },
+      "button": { "color": { "background": "#0F3D2E", "text": "#F9F6EE" }, "border": { "radius": "999px" }, "typography": { "fontWeight": "650" } }
+    }
+  }
+}
